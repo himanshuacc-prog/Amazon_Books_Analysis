@@ -4,23 +4,6 @@ An analysis the Amazon Top 50 Bestselling Books list from 2009 to 2019 using Pyt
 
 Dataset: [Kaggle link](https://www.kaggle.com/datasets/sootersaalu/amazon-top-50-bestselling-books-2009-2019)
 
-## Files
-
-```
-Amazon_Books_Analysis/
-├── Amazon_books.csv   # The dataset
-├── analysis.ipynb     # The notebook with all the code
-├── README.md
-└── .venv/             # Virtual environment (not uploaded to GitHub)
-```
-
-## How to Run It
-
-1. Create the virtual environment: `py -m venv .venv`
-2. Activate it: `.\.venv\Scripts\Activate.ps1`
-3. Install the libraries: `python -m pip install pandas numpy matplotlib seaborn jupyter ipykernel`
-4. Open `analysis.ipynb` and select the `.venv` kernel.
-
 ## The Data
 
 The file has 550 rows and 7 columns: Name, Author, User Rating, Reviews, Price, Year, and Genre. Each year has 50 books on the list, for 11 years.
