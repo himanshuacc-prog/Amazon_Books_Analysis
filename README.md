@@ -1,6 +1,7 @@
 # Amazon Top 50 Bestselling Books Analysis (2009-2019)
 
-An analysis the Amazon Top 50 Bestselling Books list from 2009 to 2019 using Python. The goal was to find out what kinds of books made the list, which authors showed up most, and how ratings, reviews, and prices compare.
+An analysis the Amazon Top 50 Bestselling Books list from 2009 to 2019 using Python.
+The goal was to find out what kinds of books made the list, which authors showed up most, and how ratings, reviews, and prices compare.
 
 Dataset: [Kaggle link](https://www.kaggle.com/datasets/sootersaalu/amazon-top-50-bestselling-books-2009-2019)
 
@@ -26,6 +27,15 @@ The file has 550 rows and 7 columns: Name, Author, User Rating, Reviews, Price, 
 - Rating by genre: Fiction averages 4.62 and Non Fiction averages 4.60. That difference is too small to matter.
 - Lowest ratings Ratings go from 3.3 to 4.9. The lowest-rated books include 'The Casual Vacancy', 'Go Set a Watchman', and 'Fifty Shades of Grey'.
 
+
+## What This Means
+
+- Non-fiction books made up most of the  list in 10 of 11 years. This suggests that the list favoured non-fiction but doesnt tell us which genres sold more copies.
+- The genre mix didn't follow a clear trend. Non-fiction did lead but its share moved up and down without a clear direciton.
+- The rising averages reflect which books made each year's list. Because each book has only one rating and review count in this dataset, we can't tell whether individual books gained reviews or improved over time.
+- A books price tells us almost nothing about its rating and how people review it.
+
+
 ## Limitations
 
 - Because most books have one fixed rating, review count, and price, I can't tell how most books changed over time.
@@ -33,7 +43,3 @@ The file has 550 rows and 7 columns: Name, Author, User Rating, Reviews, Price, 
 - The year-to-year changes in genre are small, and I haven't tested whether they're bigger than chance.
 - Reviews are a single snapshot, so older and newer books aren't directly comparable.
 
-## What's Next
-
-- Test whether the genre changes from year to year are bigger than chance.
-- Make charts for ratings, reviews, and prices by year.
